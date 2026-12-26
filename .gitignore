@@ -1,0 +1,13 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Private encryption keys
+keys/*.pem
+
+# Generated encrypted and decrypted test files
+*.encrypted
+sample_decrypted.txt
+sample_gui_decrypted.txt
